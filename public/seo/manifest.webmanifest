@@ -1,0 +1,29 @@
+{
+  "short_name": "t0bi",
+  "name": "t0bi dunbu",
+  "description": "Tobias Laudenklos, 25 Jahre Erfahrung in diversen Bereichen der IT.",
+  "icons": [
+    {
+      "src": "/portfolio/seo/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/portfolio/seo/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/portfolio/seo/maskable-icon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/portfolio/?utm_source=pwa",
+  "start_url": "/portfolio/?utm_source=pwa",
+  "display": "standalone",
+  "scope": "/portfolio/"
+}
