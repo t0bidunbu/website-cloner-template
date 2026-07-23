@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { GitHubIcon, XIcon } from "@/components/icons";
 
 const ROWS: { label: string; values: { text: string; href?: string }[] }[] = [
@@ -50,6 +51,16 @@ export function SiteFooter() {
               </div>
             ))}
           </dl>
+
+          {/* Legal row */}
+          <div className="screen-line-top flex items-center justify-center py-3 font-mono text-sm">
+            <Link
+              href="/impressum"
+              className="text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+            >
+              Impressum
+            </Link>
+          </div>
 
           {/* Social + DMCA row */}
           <div className="screen-line-top flex items-center justify-center gap-2 py-3">

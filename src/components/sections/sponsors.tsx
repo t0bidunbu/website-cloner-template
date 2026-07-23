@@ -9,12 +9,12 @@ export function Sponsors() {
   return (
     <Panel>
       <PanelHeader>
-        <PanelTitle>Backed by the community</PanelTitle>
+        <PanelTitle>Eigene Projekte</PanelTitle>
       </PanelHeader>
 
       <div className="px-4 py-3">
         <p className="text-balance text-muted-foreground">
-          Grateful to the sponsors who make this work possible.
+          Weitere Projekte, die ich betreibe und weiterentwickle.
         </p>
       </div>
 

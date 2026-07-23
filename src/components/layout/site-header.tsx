@@ -13,7 +13,7 @@ const NAV = [
   { label: "about me", href: "/about-me" },
   { label: "my projects", href: "/project" },
   { label: "audi et intueri", href: "/audi-et-intueri" },
-  { label: "Sponsors", href: "/sponsors" },
+  { label: "eigene projekte", href: "/sponsors" },
 ];
 
 export function SiteHeader() {

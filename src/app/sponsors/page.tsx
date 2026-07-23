@@ -1,7 +1,7 @@
 import { PageContainer, PageContainerInner } from "@/components/common/panel";
 import { Sponsors } from "@/components/sections/sponsors";
 
-export const metadata = { title: "Sponsors" };
+export const metadata = { title: "Eigene Projekte" };
 
 export default function SponsorsPage() {
   return (

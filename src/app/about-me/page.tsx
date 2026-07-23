@@ -20,7 +20,7 @@ export default function AboutMePage() {
           </p>
           <div className="overflow-hidden">
             <Image
-              src="/portfolio/images/about-me-transparent.v1.png"
+              src="/images/about-me-transparent.v1.png"
               alt="Tobias Laudenklos"
               width={1200}
               height={600}

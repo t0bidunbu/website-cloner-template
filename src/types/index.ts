@@ -28,13 +28,6 @@ export interface ComponentItem {
   isNew?: boolean;
 }
 
-export interface BlogPost {
-  title: string;
-  slug: string;
-  date: string; // dd.mm.yyyy
-  cover: string; // local /images/blog/*.webp
-}
-
 export interface StackGroup {
   index: string; // "01"
   label: string; // "Language"

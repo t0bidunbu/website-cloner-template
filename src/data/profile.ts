@@ -5,10 +5,10 @@ export const profile = {
   displayNickname: "t0bi",
   title: "Developer / Administrator / CTA",
   avatar: {
-    lightOff: "/portfolio/images/t0birembg.v2.png",
-    lightOn: "/portfolio/images/t0bilogoa.v2.png",
-    darkOff: "/portfolio/images/t0birembg.v2.png",
-    darkOn: "/portfolio/images/t0bilogoa.v2.png",
+    lightOff: "/images/t0birembg.v2.png",
+    lightOn: "/images/t0bilogoa.v2.png",
+    darkOff: "/images/t0birembg.v2.png",
+    darkOn: "/images/t0bilogoa.v2.png",
   },
   timezone: "Europe/Berlin",
 };

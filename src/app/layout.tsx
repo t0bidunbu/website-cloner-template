@@ -26,29 +26,32 @@ const ibmPlexSerif = IBM_Plex_Serif({
 export const metadata: Metadata = {
   metadataBase: new URL("https://t0bi.net"),
   title: {
-    default: "t0bi dunbu – Design Engineer",
-    template: "%s – t0bi dunbu",
+    default: "Tobias Laudenklos – Developer & Administrator",
+    template: "%s – Tobias Laudenklos",
   },
   description:
     "Tobias Laudenklos, 25 Jahre Erfahrung in diversen Bereichen der IT. Entwickler von t0bi.net, yakreiter.net, bibabook.de, sDROID.de und des Yakreiter AI Terminals.",
+  alternates: {
+    canonical: "/",
+  },
   icons: {
     icon: [
-      { url: "/portfolio/seo/favicon.ico", sizes: "32x32" },
+      { url: "/seo/favicon.ico", sizes: "32x32" },
     ],
   },
-  manifest: "/portfolio/seo/manifest.webmanifest",
+  manifest: "/seo/manifest.webmanifest",
   openGraph: {
-    title: "t0bi dunbu – Design Engineer",
+    title: "Tobias Laudenklos – Developer & Administrator",
     description:
       "Tobias Laudenklos, 25 Jahre Erfahrung in diversen Bereichen der IT. Entwickler von t0bi.net, yakreiter.net, bibabook.de, sDROID.de und des Yakreiter AI Terminals.",
     url: "https://t0bi.net",
-    siteName: "t0bi dunbu",
+    siteName: "t0bi.net",
     locale: "de_DE",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "t0bi dunbu – Design Engineer",
+    title: "Tobias Laudenklos – Developer & Administrator",
     description:
       "Tobias Laudenklos, 25 Jahre Erfahrung in diversen Bereichen der IT. Entwickler von t0bi.net, yakreiter.net, bibabook.de, sDROID.de und des Yakreiter AI Terminals.",
     creator: "@LaudeTobi",
@@ -62,7 +65,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="de"
       className={`${geistSans.variable} ${geistMono.variable} ${ibmPlexSerif.variable} dark h-full antialiased [--font-sans:var(--font-geist-sans)] [--font-mono:var(--font-geist-mono)]`}
       suppressHydrationWarning
     >
@@ -72,6 +75,46 @@ export default function RootLayout({
           strategy="beforeInteractive"
           dangerouslySetInnerHTML={{
             __html: `(function(){try{var t=localStorage.getItem('theme');var d=t?t==='dark':true;var c=document.documentElement.classList;c.toggle('dark',d);c.toggle('light',!d);}catch(e){}})();`,
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "Person",
+                  "@id": "https://t0bi.net/#person",
+                  name: "Tobias Laudenklos",
+                  alternateName: "t0bi",
+                  url: "https://t0bi.net/",
+                  jobTitle: ["Developer", "Administrator"],
+                  description:
+                    "Tobias Laudenklos (t0bi) ist Developer und Administrator mit 25 Jahren Erfahrung in der IT. Er baut Websites, Multiplayer-Games und KI-Tools und betreibt seine eigene Server-Infrastruktur.",
+                  sameAs: [
+                    "https://github.com/t0bidunbu",
+                    "https://x.com/LaudeTobi",
+                    "https://sdroid.de",
+                    "https://bibabook.de",
+                    "https://board.t0bi.net",
+                    "https://icon.t0bi.net",
+                    "https://meditation.t0bi.net",
+                    "https://sim.t0bi.net",
+                  ],
+                },
+                {
+                  "@type": "WebSite",
+                  "@id": "https://t0bi.net/#website",
+                  url: "https://t0bi.net/",
+                  name: "t0bi.net",
+                  description:
+                    "Tobias Laudenklos — Developer, Administrator. Websites, Games, KI-Tools.",
+                  publisher: { "@id": "https://t0bi.net/#person" },
+                  inLanguage: "de",
+                },
+              ],
+            }),
           }}
         />
       </head>

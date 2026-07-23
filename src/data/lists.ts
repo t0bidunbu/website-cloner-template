@@ -65,7 +65,7 @@ export const bookmarks: BookmarkItem[] = [
   { title: "Making Software", author: "Dan Hollick", type: "Book", date: "08.06.2026" },
   { title: "A Clock That Doesn't Snap", author: "Ethan Niser", type: "Article", date: "07.06.2026" },
 ];
-export const bookmarksCount = 22;
+export const bookmarksCount = 6;
 
 export const testimonials: Testimonial[] = [];
 
