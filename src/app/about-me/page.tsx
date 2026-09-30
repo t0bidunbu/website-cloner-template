@@ -15,6 +15,8 @@ export default function AboutMePage() {
             born 1976, digital native prototype{"\n"}
             educated as paramedic, it systemengineer and MCITP enterprise admin{"\n"}
             linux certified{"\n"}
+            today: building my own open-source and web projects,{"\n"}
+            advising a founding team of friends on it, ai and workflows (pro bono){"\n"}
             still alive{"\n"}
             sat - chit - ananda
           </p>

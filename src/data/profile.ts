@@ -3,7 +3,7 @@ import type { OverviewItem, SocialLink } from "@/types";
 export const profile = {
   name: "Tobias Laudenklos",
   displayNickname: "t0bi",
-  title: "Developer / Administrator / CTA",
+  title: "Developer / Administrator / IT & AI Advisor",
   avatar: {
     lightOff: "/images/t0birembg.v2.png",
     lightOn: "/images/t0bilogoa.v2.png",
@@ -14,7 +14,7 @@ export const profile = {
 };
 
 export const overviewLeft: OverviewItem[] = [
-  { icon: "code", label: "CTA @Yakreiter Kollektiv" },
+  { icon: "code", label: "IT & AI advice for founders · pro bono" },
   { icon: "map-pin", label: "Weinheim, Germany" },
   { icon: "phone", label: "on request" },
 ];

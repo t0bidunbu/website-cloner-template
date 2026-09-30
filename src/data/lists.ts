@@ -71,7 +71,6 @@ export const testimonials: Testimonial[] = [];
 
 export const sponsors: Sponsor[] = [
   { name: "yakreiter.net", href: "https://yakreiter.net" },
-  { name: "luplan.de", href: "https://luplan.de" },
+  { name: "bibabook.de", href: "https://bibabook.de" },
   { name: "sDROID", href: "https://sdroid.de" },
-  { name: "Luplan Chat", href: "https://chat.luplan.de" },
 ];
