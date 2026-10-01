@@ -23,8 +23,14 @@ const ibmPlexSerif = IBM_Plex_Serif({
   style: ["normal", "italic"],
 });
 
+// Build timestamp: used as publish/modified date for link previews (LinkedIn Post Inspector).
+const BUILD_DATE = new Date().toISOString();
+const FIRST_PUBLISHED = "2026-07-23T00:00:00+02:00";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://t0bi.net"),
+  authors: [{ name: "Tobias Laudenklos", url: "https://t0bi.net" }],
+  creator: "Tobias Laudenklos",
   title: {
     default: "Tobias Laudenklos – Developer & Administrator",
     template: "%s – Tobias Laudenklos",
@@ -79,6 +85,11 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
+        {/* LinkedIn reads name="author" and og:publish_date; article:* for other crawlers */}
+        <meta name="publish_date" property="og:publish_date" content={BUILD_DATE} />
+        <meta property="article:author" content="Tobias Laudenklos" />
+        <meta property="article:published_time" content={FIRST_PUBLISHED} />
+        <meta property="article:modified_time" content={BUILD_DATE} />
         <Script
           id="theme-init"
           strategy="beforeInteractive"
