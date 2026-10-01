@@ -16,6 +16,9 @@ npm run build
 ssh "$HOST" "tar -C /var/www -czf \$HOME/t0bi.net-backup-$STAMP.tgz --exclude='t0bi.net/.private' t0bi.net"
 echo "Backup: ~/t0bi.net-backup-$STAMP.tgz on $HOST"
 
-rsync -av --chmod=D755,F644 dist/ "$HOST:$DOCROOT/"
+# macOS openrsync has no --chmod: copy without perms, then normalise only the deployed paths.
+rsync -rltv --no-perms --exclude='.DS_Store' dist/ "$HOST:$DOCROOT/"
+PATHS="$(cd dist && ls -A | grep -v '^\.DS_Store$' | sed "s#^#$DOCROOT/#" | tr '\n' ' ')"
+ssh "$HOST" "find $PATHS -type d -exec chmod 755 {} + && find $PATHS -type f -exec chmod 644 {} + && chgrp -R www-data $PATHS"
 
 curl -fsS -o /dev/null -w "t0bi.net -> %{http_code}\n" https://t0bi.net/
