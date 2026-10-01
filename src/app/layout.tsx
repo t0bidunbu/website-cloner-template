@@ -48,6 +48,14 @@ export const metadata: Metadata = {
     siteName: "t0bi.net",
     locale: "de_DE",
     type: "website",
+    images: [
+      {
+        url: "/images/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "t0bi.net – Tobias Laudenklos",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
@@ -55,6 +63,7 @@ export const metadata: Metadata = {
     description:
       "Tobias Laudenklos, 25 Jahre Erfahrung in diversen Bereichen der IT. Entwickler von t0bi.net, yakreiter.net, bibabook.de, sDROID.de und des Yakreiter AI Terminals.",
     creator: "@LaudeTobi",
+    images: ["/images/og-image.png"],
   },
 };
 
